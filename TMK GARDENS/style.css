@@ -1,0 +1,26 @@
+body{
+    background-image: url(green.jpg);
+}
+
+h1{
+    color: bisque;
+}
+h2{
+    color: bisque;
+}
+ul{
+    color: beige;
+    font-size: large;
+}
+/* Responsiveness */
+@media max-widith 800px {
+img {
+    max-widith: 100%
+    height: :autofill;
+}
+video{
+    max-width: 800px;
+    height: auto;
+}
+    
+}
